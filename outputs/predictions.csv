@@ -1,0 +1,1201 @@
+review_id,predicted_label
+1,Product Defect
+2,Order Fulfillment
+3,Delivery
+4,Positive Feedback
+5,Delivery
+6,Billing
+7,Delivery
+8,Delivery
+9,Positive Feedback
+10,Positive Feedback
+11,Product Defect
+12,Billing
+13,Positive Feedback
+14,Positive Feedback
+15,Delivery
+16,Positive Feedback
+17,Order Fulfillment
+18,Billing
+19,Delivery
+20,Positive Feedback
+21,Positive Feedback
+22,Delivery
+23,Delivery
+24,Positive Feedback
+25,Positive Feedback
+26,Delivery
+27,Positive Feedback
+28,Delivery
+29,Billing
+30,Positive Feedback
+31,Positive Feedback
+32,Delivery
+33,Positive Feedback
+34,Delivery
+35,Delivery
+36,Billing
+37,Positive Feedback
+38,Delivery
+39,Positive Feedback
+40,Positive Feedback
+41,Delivery
+42,Delivery
+43,Delivery
+44,Delivery
+45,Delivery
+46,Billing
+47,Delivery
+48,Billing
+49,Delivery
+50,Positive Feedback
+51,Delivery
+52,Delivery
+53,Positive Feedback
+54,Positive Feedback
+55,Positive Feedback
+56,Billing
+57,Positive Feedback
+58,Positive Feedback
+59,Positive Feedback
+60,Delivery
+61,Positive Feedback
+62,Delivery
+63,Delivery
+64,Delivery
+65,Delivery
+66,Delivery
+67,Positive Feedback
+68,Positive Feedback
+69,Delivery
+70,Product Defect
+71,Positive Feedback
+72,Positive Feedback
+73,Positive Feedback
+74,Positive Feedback
+75,Positive Feedback
+76,Delivery
+77,Billing
+78,Delivery
+79,Billing
+80,Billing
+81,Billing
+82,Positive Feedback
+83,Delivery
+84,Delivery
+85,Positive Feedback
+86,Delivery
+87,Product Defect
+88,Billing
+89,Positive Feedback
+90,Positive Feedback
+91,Billing
+92,Billing
+93,Positive Feedback
+94,Delivery
+95,Positive Feedback
+96,Positive Feedback
+97,Positive Feedback
+98,Delivery
+99,Positive Feedback
+100,Order Fulfillment
+101,Product Defect
+102,Positive Feedback
+103,Delivery
+104,Positive Feedback
+105,Delivery
+106,Positive Feedback
+107,Billing
+108,Delivery
+109,Delivery
+110,Billing
+111,Delivery
+112,Positive Feedback
+113,Delivery
+114,Positive Feedback
+115,Billing
+116,Delivery
+117,Order Fulfillment
+118,Product Defect
+119,Billing
+120,Product Defect
+121,Positive Feedback
+122,Order Fulfillment
+123,Billing
+124,Delivery
+125,Positive Feedback
+126,Positive Feedback
+127,Product Defect
+128,Order Fulfillment
+129,Delivery
+130,Delivery
+131,Delivery
+132,Positive Feedback
+133,Billing
+134,Billing
+135,Delivery
+136,Positive Feedback
+137,Positive Feedback
+138,Delivery
+139,Billing
+140,Positive Feedback
+141,Positive Feedback
+142,Positive Feedback
+143,Delivery
+144,Billing
+145,Billing
+146,Billing
+147,Delivery
+148,Delivery
+149,Positive Feedback
+150,Delivery
+151,Positive Feedback
+152,Delivery
+153,Positive Feedback
+154,Delivery
+155,Billing
+156,Positive Feedback
+157,Delivery
+158,Positive Feedback
+159,Delivery
+160,Delivery
+161,Positive Feedback
+162,Billing
+163,Delivery
+164,Delivery
+165,Positive Feedback
+166,Positive Feedback
+167,Order Fulfillment
+168,Billing
+169,Delivery
+170,Delivery
+171,Billing
+172,Positive Feedback
+173,Product Defect
+174,Positive Feedback
+175,Positive Feedback
+176,Positive Feedback
+177,Delivery
+178,Positive Feedback
+179,Billing
+180,Positive Feedback
+181,Billing
+182,Billing
+183,Billing
+184,Product Defect
+185,Delivery
+186,Billing
+187,Delivery
+188,Delivery
+189,Billing
+190,Positive Feedback
+191,Positive Feedback
+192,Positive Feedback
+193,Delivery
+194,Delivery
+195,Delivery
+196,Billing
+197,Billing
+198,Positive Feedback
+199,Billing
+200,Positive Feedback
+201,Positive Feedback
+202,Delivery
+203,Positive Feedback
+204,Positive Feedback
+205,Delivery
+206,Delivery
+207,Positive Feedback
+208,Delivery
+209,Billing
+210,Positive Feedback
+211,Positive Feedback
+212,Product Defect
+213,Positive Feedback
+214,Delivery
+215,Product Defect
+216,Delivery
+217,Billing
+218,Positive Feedback
+219,Delivery
+220,Billing
+221,Billing
+222,Delivery
+223,Positive Feedback
+224,Delivery
+225,Delivery
+226,Delivery
+227,Order Fulfillment
+228,Delivery
+229,Delivery
+230,Product Defect
+231,Delivery
+232,Delivery
+233,Positive Feedback
+234,Billing
+235,Delivery
+236,Positive Feedback
+237,Delivery
+238,Product Defect
+239,Billing
+240,Positive Feedback
+241,Positive Feedback
+242,Positive Feedback
+243,Delivery
+244,Billing
+245,Delivery
+246,Delivery
+247,Product Defect
+248,Billing
+249,Positive Feedback
+250,Positive Feedback
+251,Positive Feedback
+252,Delivery
+253,Positive Feedback
+254,Positive Feedback
+255,Positive Feedback
+256,Delivery
+257,Billing
+258,Delivery
+259,Positive Feedback
+260,Positive Feedback
+261,Delivery
+262,Positive Feedback
+263,Delivery
+264,Order Fulfillment
+265,Delivery
+266,Billing
+267,Positive Feedback
+268,Billing
+269,Delivery
+270,Billing
+271,Delivery
+272,Positive Feedback
+273,Positive Feedback
+274,Delivery
+275,Delivery
+276,Positive Feedback
+277,Positive Feedback
+278,Positive Feedback
+279,Billing
+280,Delivery
+281,Delivery
+282,Positive Feedback
+283,Positive Feedback
+284,Positive Feedback
+285,Positive Feedback
+286,Product Defect
+287,Delivery
+288,Delivery
+289,Billing
+290,Delivery
+291,Positive Feedback
+292,Billing
+293,Delivery
+294,Billing
+295,Delivery
+296,Billing
+297,Order Fulfillment
+298,Billing
+299,Delivery
+300,Positive Feedback
+301,Delivery
+302,Positive Feedback
+303,Positive Feedback
+304,Positive Feedback
+305,Delivery
+306,Positive Feedback
+307,Delivery
+308,Delivery
+309,Positive Feedback
+310,Delivery
+311,Delivery
+312,Billing
+313,Billing
+314,Positive Feedback
+315,Product Defect
+316,Positive Feedback
+317,Delivery
+318,Billing
+319,Positive Feedback
+320,Positive Feedback
+321,Billing
+322,Positive Feedback
+323,Billing
+324,Delivery
+325,Order Fulfillment
+326,Billing
+327,Product Defect
+328,Positive Feedback
+329,Product Defect
+330,Positive Feedback
+331,Order Fulfillment
+332,Positive Feedback
+333,Positive Feedback
+334,Delivery
+335,Positive Feedback
+336,Product Defect
+337,Positive Feedback
+338,Positive Feedback
+339,Delivery
+340,Positive Feedback
+341,Billing
+342,Product Defect
+343,Positive Feedback
+344,Delivery
+345,Positive Feedback
+346,Delivery
+347,Billing
+348,Positive Feedback
+349,Positive Feedback
+350,Delivery
+351,Delivery
+352,Positive Feedback
+353,Positive Feedback
+354,Delivery
+355,Order Fulfillment
+356,Delivery
+357,Positive Feedback
+358,Delivery
+359,Delivery
+360,Billing
+361,Positive Feedback
+362,Delivery
+363,Delivery
+364,Delivery
+365,Billing
+366,Billing
+367,Delivery
+368,Positive Feedback
+369,Delivery
+370,Positive Feedback
+371,Order Fulfillment
+372,Billing
+373,Delivery
+374,Product Defect
+375,Delivery
+376,Billing
+377,Delivery
+378,Positive Feedback
+379,Product Defect
+380,Delivery
+381,Positive Feedback
+382,Positive Feedback
+383,Positive Feedback
+384,Product Defect
+385,Delivery
+386,Delivery
+387,Delivery
+388,Delivery
+389,Billing
+390,Positive Feedback
+391,Delivery
+392,Order Fulfillment
+393,Positive Feedback
+394,Order Fulfillment
+395,Order Fulfillment
+396,Delivery
+397,Delivery
+398,Product Defect
+399,Positive Feedback
+400,Delivery
+401,Product Defect
+402,Positive Feedback
+403,Delivery
+404,Delivery
+405,Delivery
+406,Delivery
+407,Positive Feedback
+408,Billing
+409,Positive Feedback
+410,Delivery
+411,Billing
+412,Delivery
+413,Product Defect
+414,Delivery
+415,Billing
+416,Delivery
+417,Delivery
+418,Billing
+419,Order Fulfillment
+420,Billing
+421,Positive Feedback
+422,Delivery
+423,Positive Feedback
+424,Delivery
+425,Delivery
+426,Delivery
+427,Delivery
+428,Positive Feedback
+429,Positive Feedback
+430,Positive Feedback
+431,Delivery
+432,Delivery
+433,Delivery
+434,Billing
+435,Positive Feedback
+436,Positive Feedback
+437,Positive Feedback
+438,Delivery
+439,Positive Feedback
+440,Billing
+441,Order Fulfillment
+442,Order Fulfillment
+443,Positive Feedback
+444,Positive Feedback
+445,Delivery
+446,Delivery
+447,Positive Feedback
+448,Positive Feedback
+449,Positive Feedback
+450,Billing
+451,Billing
+452,Delivery
+453,Positive Feedback
+454,Positive Feedback
+455,Positive Feedback
+456,Billing
+457,Billing
+458,Positive Feedback
+459,Product Defect
+460,Billing
+461,Billing
+462,Delivery
+463,Billing
+464,Positive Feedback
+465,Positive Feedback
+466,Positive Feedback
+467,Billing
+468,Delivery
+469,Product Defect
+470,Delivery
+471,Positive Feedback
+472,Delivery
+473,Billing
+474,Delivery
+475,Delivery
+476,Positive Feedback
+477,Delivery
+478,Delivery
+479,Product Defect
+480,Positive Feedback
+481,Billing
+482,Delivery
+483,Product Defect
+484,Delivery
+485,Delivery
+486,Delivery
+487,Billing
+488,Positive Feedback
+489,Delivery
+490,Billing
+491,Billing
+492,Delivery
+493,Positive Feedback
+494,Positive Feedback
+495,Delivery
+496,Delivery
+497,Positive Feedback
+498,Delivery
+499,Product Defect
+500,Delivery
+501,Delivery
+502,Delivery
+503,Positive Feedback
+504,Positive Feedback
+505,Delivery
+506,Positive Feedback
+507,Delivery
+508,Order Fulfillment
+509,Delivery
+510,Delivery
+511,Delivery
+512,Billing
+513,Order Fulfillment
+514,Positive Feedback
+515,Positive Feedback
+516,Product Defect
+517,Delivery
+518,Positive Feedback
+519,Delivery
+520,Delivery
+521,Delivery
+522,Delivery
+523,Billing
+524,Positive Feedback
+525,Delivery
+526,Delivery
+527,Product Defect
+528,Delivery
+529,Product Defect
+530,Delivery
+531,Delivery
+532,Product Defect
+533,Delivery
+534,Positive Feedback
+535,Positive Feedback
+536,Delivery
+537,Delivery
+538,Billing
+539,Product Defect
+540,Billing
+541,Delivery
+542,Product Defect
+543,Order Fulfillment
+544,Delivery
+545,Delivery
+546,Delivery
+547,Billing
+548,Positive Feedback
+549,Positive Feedback
+550,Positive Feedback
+551,Billing
+552,Delivery
+553,Positive Feedback
+554,Delivery
+555,Delivery
+556,Delivery
+557,Billing
+558,Delivery
+559,Product Defect
+560,Delivery
+561,Positive Feedback
+562,Positive Feedback
+563,Delivery
+564,Billing
+565,Delivery
+566,Delivery
+567,Positive Feedback
+568,Order Fulfillment
+569,Delivery
+570,Positive Feedback
+571,Positive Feedback
+572,Delivery
+573,Billing
+574,Delivery
+575,Billing
+576,Positive Feedback
+577,Positive Feedback
+578,Positive Feedback
+579,Positive Feedback
+580,Positive Feedback
+581,Positive Feedback
+582,Positive Feedback
+583,Positive Feedback
+584,Delivery
+585,Billing
+586,Positive Feedback
+587,Positive Feedback
+588,Positive Feedback
+589,Delivery
+590,Delivery
+591,Billing
+592,Positive Feedback
+593,Positive Feedback
+594,Positive Feedback
+595,Positive Feedback
+596,Positive Feedback
+597,Delivery
+598,Positive Feedback
+599,Billing
+600,Delivery
+601,Delivery
+602,Positive Feedback
+603,Positive Feedback
+604,Delivery
+605,Positive Feedback
+606,Positive Feedback
+607,Billing
+608,Positive Feedback
+609,Positive Feedback
+610,Positive Feedback
+611,Positive Feedback
+612,Product Defect
+613,Billing
+614,Delivery
+615,Product Defect
+616,Positive Feedback
+617,Positive Feedback
+618,Billing
+619,Positive Feedback
+620,Delivery
+621,Delivery
+622,Positive Feedback
+623,Delivery
+624,Product Defect
+625,Billing
+626,Positive Feedback
+627,Positive Feedback
+628,Billing
+629,Delivery
+630,Positive Feedback
+631,Billing
+632,Delivery
+633,Positive Feedback
+634,Billing
+635,Positive Feedback
+636,Billing
+637,Positive Feedback
+638,Delivery
+639,Positive Feedback
+640,Delivery
+641,Billing
+642,Billing
+643,Delivery
+644,Product Defect
+645,Delivery
+646,Billing
+647,Positive Feedback
+648,Delivery
+649,Delivery
+650,Positive Feedback
+651,Delivery
+652,Delivery
+653,Order Fulfillment
+654,Billing
+655,Positive Feedback
+656,Positive Feedback
+657,Positive Feedback
+658,Delivery
+659,Positive Feedback
+660,Product Defect
+661,Order Fulfillment
+662,Billing
+663,Delivery
+664,Delivery
+665,Positive Feedback
+666,Delivery
+667,Billing
+668,Delivery
+669,Billing
+670,Delivery
+671,Positive Feedback
+672,Positive Feedback
+673,Billing
+674,Positive Feedback
+675,Positive Feedback
+676,Billing
+677,Billing
+678,Product Defect
+679,Positive Feedback
+680,Billing
+681,Positive Feedback
+682,Billing
+683,Positive Feedback
+684,Billing
+685,Delivery
+686,Delivery
+687,Positive Feedback
+688,Delivery
+689,Positive Feedback
+690,Delivery
+691,Positive Feedback
+692,Billing
+693,Positive Feedback
+694,Billing
+695,Positive Feedback
+696,Delivery
+697,Billing
+698,Positive Feedback
+699,Delivery
+700,Delivery
+701,Positive Feedback
+702,Product Defect
+703,Delivery
+704,Delivery
+705,Product Defect
+706,Delivery
+707,Product Defect
+708,Positive Feedback
+709,Delivery
+710,Positive Feedback
+711,Positive Feedback
+712,Delivery
+713,Positive Feedback
+714,Positive Feedback
+715,Positive Feedback
+716,Delivery
+717,Billing
+718,Billing
+719,Billing
+720,Billing
+721,Delivery
+722,Delivery
+723,Positive Feedback
+724,Delivery
+725,Positive Feedback
+726,Billing
+727,Positive Feedback
+728,Positive Feedback
+729,Positive Feedback
+730,Positive Feedback
+731,Positive Feedback
+732,Billing
+733,Delivery
+734,Delivery
+735,Product Defect
+736,Positive Feedback
+737,Product Defect
+738,Order Fulfillment
+739,Order Fulfillment
+740,Positive Feedback
+741,Delivery
+742,Billing
+743,Billing
+744,Positive Feedback
+745,Delivery
+746,Billing
+747,Positive Feedback
+748,Delivery
+749,Positive Feedback
+750,Delivery
+751,Positive Feedback
+752,Order Fulfillment
+753,Positive Feedback
+754,Billing
+755,Positive Feedback
+756,Delivery
+757,Positive Feedback
+758,Delivery
+759,Product Defect
+760,Billing
+761,Positive Feedback
+762,Delivery
+763,Billing
+764,Billing
+765,Product Defect
+766,Delivery
+767,Delivery
+768,Billing
+769,Delivery
+770,Positive Feedback
+771,Positive Feedback
+772,Positive Feedback
+773,Positive Feedback
+774,Delivery
+775,Billing
+776,Delivery
+777,Delivery
+778,Billing
+779,Positive Feedback
+780,Positive Feedback
+781,Positive Feedback
+782,Delivery
+783,Positive Feedback
+784,Positive Feedback
+785,Delivery
+786,Delivery
+787,Positive Feedback
+788,Positive Feedback
+789,Delivery
+790,Positive Feedback
+791,Positive Feedback
+792,Delivery
+793,Delivery
+794,Billing
+795,Positive Feedback
+796,Delivery
+797,Delivery
+798,Positive Feedback
+799,Positive Feedback
+800,Positive Feedback
+801,Billing
+802,Delivery
+803,Positive Feedback
+804,Delivery
+805,Delivery
+806,Order Fulfillment
+807,Delivery
+808,Order Fulfillment
+809,Delivery
+810,Positive Feedback
+811,Positive Feedback
+812,Positive Feedback
+813,Product Defect
+814,Positive Feedback
+815,Positive Feedback
+816,Delivery
+817,Delivery
+818,Delivery
+819,Product Defect
+820,Positive Feedback
+821,Positive Feedback
+822,Billing
+823,Billing
+824,Delivery
+825,Positive Feedback
+826,Delivery
+827,Delivery
+828,Product Defect
+829,Positive Feedback
+830,Delivery
+831,Delivery
+832,Delivery
+833,Billing
+834,Positive Feedback
+835,Delivery
+836,Delivery
+837,Billing
+838,Positive Feedback
+839,Delivery
+840,Delivery
+841,Positive Feedback
+842,Positive Feedback
+843,Delivery
+844,Billing
+845,Positive Feedback
+846,Delivery
+847,Positive Feedback
+848,Delivery
+849,Positive Feedback
+850,Billing
+851,Billing
+852,Product Defect
+853,Product Defect
+854,Positive Feedback
+855,Positive Feedback
+856,Positive Feedback
+857,Billing
+858,Positive Feedback
+859,Positive Feedback
+860,Delivery
+861,Billing
+862,Billing
+863,Order Fulfillment
+864,Billing
+865,Product Defect
+866,Positive Feedback
+867,Positive Feedback
+868,Positive Feedback
+869,Delivery
+870,Billing
+871,Positive Feedback
+872,Positive Feedback
+873,Product Defect
+874,Delivery
+875,Positive Feedback
+876,Billing
+877,Delivery
+878,Delivery
+879,Product Defect
+880,Positive Feedback
+881,Billing
+882,Delivery
+883,Delivery
+884,Positive Feedback
+885,Product Defect
+886,Positive Feedback
+887,Delivery
+888,Positive Feedback
+889,Delivery
+890,Billing
+891,Positive Feedback
+892,Delivery
+893,Positive Feedback
+894,Billing
+895,Positive Feedback
+896,Delivery
+897,Delivery
+898,Positive Feedback
+899,Delivery
+900,Positive Feedback
+901,Positive Feedback
+902,Delivery
+903,Delivery
+904,Delivery
+905,Delivery
+906,Delivery
+907,Positive Feedback
+908,Positive Feedback
+909,Billing
+910,Delivery
+911,Product Defect
+912,Billing
+913,Positive Feedback
+914,Delivery
+915,Positive Feedback
+916,Product Defect
+917,Billing
+918,Delivery
+919,Positive Feedback
+920,Positive Feedback
+921,Delivery
+922,Delivery
+923,Delivery
+924,Delivery
+925,Positive Feedback
+926,Order Fulfillment
+927,Delivery
+928,Billing
+929,Billing
+930,Delivery
+931,Positive Feedback
+932,Billing
+933,Positive Feedback
+934,Delivery
+935,Positive Feedback
+936,Delivery
+937,Positive Feedback
+938,Order Fulfillment
+939,Billing
+940,Billing
+941,Positive Feedback
+942,Delivery
+943,Delivery
+944,Billing
+945,Positive Feedback
+946,Billing
+947,Positive Feedback
+948,Billing
+949,Positive Feedback
+950,Delivery
+951,Positive Feedback
+952,Positive Feedback
+953,Billing
+954,Positive Feedback
+955,Billing
+956,Positive Feedback
+957,Positive Feedback
+958,Delivery
+959,Billing
+960,Delivery
+961,Billing
+962,Delivery
+963,Product Defect
+964,Order Fulfillment
+965,Positive Feedback
+966,Positive Feedback
+967,Product Defect
+968,Delivery
+969,Product Defect
+970,Positive Feedback
+971,Delivery
+972,Delivery
+973,Delivery
+974,Delivery
+975,Delivery
+976,Billing
+977,Delivery
+978,Delivery
+979,Product Defect
+980,Positive Feedback
+981,Order Fulfillment
+982,Delivery
+983,Delivery
+984,Positive Feedback
+985,Positive Feedback
+986,Delivery
+987,Positive Feedback
+988,Positive Feedback
+989,Billing
+990,Delivery
+991,Delivery
+992,Positive Feedback
+993,Billing
+994,Delivery
+995,Delivery
+996,Positive Feedback
+997,Positive Feedback
+998,Positive Feedback
+999,Billing
+1000,Billing
+1001,Positive Feedback
+1002,Delivery
+1003,Delivery
+1004,Positive Feedback
+1005,Delivery
+1006,Delivery
+1007,Billing
+1008,Positive Feedback
+1009,Positive Feedback
+1010,Positive Feedback
+1011,Billing
+1012,Positive Feedback
+1013,Order Fulfillment
+1014,Positive Feedback
+1015,Positive Feedback
+1016,Delivery
+1017,Positive Feedback
+1018,Positive Feedback
+1019,Positive Feedback
+1020,Positive Feedback
+1021,Positive Feedback
+1022,Positive Feedback
+1023,Order Fulfillment
+1024,Positive Feedback
+1025,Product Defect
+1026,Positive Feedback
+1027,Positive Feedback
+1028,Positive Feedback
+1029,Positive Feedback
+1030,Positive Feedback
+1031,Billing
+1032,Positive Feedback
+1033,Positive Feedback
+1034,Positive Feedback
+1035,Delivery
+1036,Billing
+1037,Delivery
+1038,Billing
+1039,Delivery
+1040,Positive Feedback
+1041,Product Defect
+1042,Billing
+1043,Delivery
+1044,Positive Feedback
+1045,Positive Feedback
+1046,Delivery
+1047,Delivery
+1048,Billing
+1049,Positive Feedback
+1050,Billing
+1051,Delivery
+1052,Positive Feedback
+1053,Positive Feedback
+1054,Delivery
+1055,Positive Feedback
+1056,Positive Feedback
+1057,Billing
+1058,Positive Feedback
+1059,Delivery
+1060,Billing
+1061,Billing
+1062,Billing
+1063,Positive Feedback
+1064,Positive Feedback
+1065,Positive Feedback
+1066,Delivery
+1067,Positive Feedback
+1068,Billing
+1069,Delivery
+1070,Product Defect
+1071,Positive Feedback
+1072,Product Defect
+1073,Delivery
+1074,Positive Feedback
+1075,Positive Feedback
+1076,Order Fulfillment
+1077,Product Defect
+1078,Positive Feedback
+1079,Billing
+1080,Delivery
+1081,Billing
+1082,Positive Feedback
+1083,Delivery
+1084,Product Defect
+1085,Positive Feedback
+1086,Delivery
+1087,Delivery
+1088,Delivery
+1089,Positive Feedback
+1090,Billing
+1091,Billing
+1092,Product Defect
+1093,Delivery
+1094,Positive Feedback
+1095,Delivery
+1096,Delivery
+1097,Positive Feedback
+1098,Positive Feedback
+1099,Billing
+1100,Positive Feedback
+1101,Positive Feedback
+1102,Billing
+1103,Billing
+1104,Positive Feedback
+1105,Billing
+1106,Order Fulfillment
+1107,Positive Feedback
+1108,Positive Feedback
+1109,Positive Feedback
+1110,Delivery
+1111,Billing
+1112,Positive Feedback
+1113,Order Fulfillment
+1114,Delivery
+1115,Delivery
+1116,Positive Feedback
+1117,Delivery
+1118,Positive Feedback
+1119,Billing
+1120,Positive Feedback
+1121,Billing
+1122,Delivery
+1123,Positive Feedback
+1124,Positive Feedback
+1125,Billing
+1126,Positive Feedback
+1127,Delivery
+1128,Delivery
+1129,Positive Feedback
+1130,Billing
+1131,Product Defect
+1132,Positive Feedback
+1133,Billing
+1134,Product Defect
+1135,Billing
+1136,Positive Feedback
+1137,Billing
+1138,Positive Feedback
+1139,Billing
+1140,Billing
+1141,Product Defect
+1142,Delivery
+1143,Billing
+1144,Billing
+1145,Positive Feedback
+1146,Delivery
+1147,Positive Feedback
+1148,Positive Feedback
+1149,Positive Feedback
+1150,Delivery
+1151,Delivery
+1152,Billing
+1153,Delivery
+1154,Product Defect
+1155,Billing
+1156,Billing
+1157,Delivery
+1158,Billing
+1159,Positive Feedback
+1160,Delivery
+1161,Positive Feedback
+1162,Billing
+1163,Billing
+1164,Delivery
+1165,Billing
+1166,Delivery
+1167,Billing
+1168,Positive Feedback
+1169,Order Fulfillment
+1170,Product Defect
+1171,Billing
+1172,Delivery
+1173,Product Defect
+1174,Billing
+1175,Billing
+1176,Delivery
+1177,Delivery
+1178,Positive Feedback
+1179,Order Fulfillment
+1180,Positive Feedback
+1181,Delivery
+1182,Order Fulfillment
+1183,Billing
+1184,Positive Feedback
+1185,Positive Feedback
+1186,Positive Feedback
+1187,Positive Feedback
+1188,Product Defect
+1189,Billing
+1190,Billing
+1191,Billing
+1192,Billing
+1193,Positive Feedback
+1194,Delivery
+1195,Positive Feedback
+1196,Positive Feedback
+1197,Delivery
+1198,Order Fulfillment
+1199,Positive Feedback
+1200,Billing

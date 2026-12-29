@@ -1,0 +1,53 @@
+name: Retail BI CI/CD Pipeline
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install Dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Syntax Check (Compile All Python Files)
+        run: |
+          python -m py_compile app.py main.py src/task1_analytics.py src/task2_rag.py src/task3_agents.py
+
+      - name: Run Backend Pipeline & Verify Outputs
+        env:
+          OPENBLAS_NUM_THREADS: "1"
+          OMP_NUM_THREADS: "1"
+          MKL_NUM_THREADS: "1"
+        run: |
+          python main.py
+          test -f outputs/predictions.csv
+          test -f outputs/dashboard.png
+          test -f outputs/architecture.png
+
+      - name: Smoke Test Multi-Agent & RAG
+        run: |
+          python -c "
+          from src.task3_agents import MultiAgentSystem
+          s = MultiAgentSystem(data_dir='data', out_dir='outputs')
+          r = s.manager_agent('What is the total revenue?')
+          assert 'data_analyst_agent' in r, 'Data agent missing'
+          p = s.knowledge_agent('How many days do approved refunds take?')
+          assert p.get('answer'), 'RAG answer empty'
+          print('CI smoke test passed!')
+          "
