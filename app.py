@@ -17,106 +17,137 @@ st.set_page_config(
     initial_sidebar_state="collapsed",
 )
 
-# --- CUSTOM COLORFUL CSS ---
+# --- CUSTOM DARK THEME CSS (SLATE + BLUE-TEAL) ---
 st.markdown("""
 <style>
-    /* Soft gradient page background */
+    /* Deep slate/midnight background */
     .stApp {
-        background: linear-gradient(135deg, #f5f7ff 0%, #eef9f6 50%, #fef6fb 100%);
+        background: radial-gradient(circle at top left, #132238 0%, #0b1220 48%, #070b14 100%);
+        color: #e2e8f0;
     }
 
-    /* Hero Header Card */
+    /* Fix headings & labels contrast */
+    h1, h2, h3, h4, .section-title, label, .stMarkdown p {
+        color: #f1f5f9 !important;
+    }
+    .stCaption, [data-testid="stCaptionContainer"] {
+        color: #94a3b8 !important;
+    }
+
+    /* Hero Header Card (Decent Slate-to-Teal) */
     .hero-card {
-        background: linear-gradient(120deg, #4f46e5 0%, #7c3aed 45%, #ec4899 100%);
+        background: linear-gradient(120deg, #0f172a 0%, #1e3a5f 55%, #0e7490 100%);
+        border: 1px solid rgba(56, 189, 248, 0.25);
         padding: 1.8rem 2.2rem;
         border-radius: 18px;
-        color: white;
-        box-shadow: 0 10px 25px rgba(79, 70, 229, 0.25);
+        color: #f8fafc;
+        box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
         margin-bottom: 1.5rem;
     }
     .hero-card h1 {
-        color: white !important;
+        color: #ffffff !important;
         margin: 0;
         font-size: 2.1rem;
         font-weight: 800;
         letter-spacing: -0.5px;
     }
     .hero-card p {
-        color: rgba(255, 255, 255, 0.92);
+        color: #bae6fd !important;
         margin: 0.4rem 0 0 0;
         font-size: 1.05rem;
     }
     .badge {
         display: inline-block;
-        background: rgba(255, 255, 255, 0.22);
-        color: #ffffff;
+        background: rgba(15, 23, 42, 0.5);
+        border: 1px solid rgba(125, 211, 252, 0.3);
+        color: #f0f9ff;
         padding: 4px 12px;
         border-radius: 999px;
         font-size: 0.78rem;
         font-weight: 600;
         margin-top: 0.8rem;
         margin-right: 6px;
-        backdrop-filter: blur(4px);
     }
 
-    /* Colorful Metric Cards */
+    /* Dark Metric Cards */
     div[data-testid="stMetric"] {
-        background: white;
+        background: #0f172a;
+        border: 1px solid #1e293b;
         padding: 1rem 1.2rem;
         border-radius: 14px;
-        border-left: 5px solid #6366f1;
-        box-shadow: 0 4px 14px rgba(15, 23, 42, 0.06);
+        border-left: 5px solid #0ea5e9;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
     }
     div[data-testid="stMetric"] label {
-        color: #475569 !important;
+        color: #94a3b8 !important;
         font-weight: 600;
     }
     div[data-testid="stMetric"] div[data-testid="stMetricValue"] {
-        color: #1e293b !important;
+        color: #f8fafc !important;
         font-weight: 800;
+    }
+
+    /* Inputs & Selectbox */
+    div[data-baseweb="select"] > div,
+    div[data-baseweb="input"] > div,
+    input[type="text"] {
+        background-color: #0f172a !important;
+        color: #f8fafc !important;
+        border-color: #334155 !important;
     }
 
     /* Styled Tabs */
     .stTabs [data-baseweb="tab-list"] {
         gap: 8px;
-        background: rgba(255, 255, 255, 0.75);
+        background: #0f172a;
+        border: 1px solid #1e293b;
         padding: 6px;
         border-radius: 14px;
-        box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
     }
     .stTabs [data-baseweb="tab"] {
         border-radius: 10px;
         padding: 10px 18px;
         font-weight: 600;
-        color: #334155;
+        color: #cbd5e1 !important;
+        background: transparent;
     }
     .stTabs [aria-selected="true"] {
-        background: linear-gradient(90deg, #4f46e5, #7c3aed) !important;
-        color: white !important;
+        background: linear-gradient(90deg, #1d4ed8, #0891b2) !important;
+        color: #ffffff !important;
     }
 
-    /* Info / Answer Cards */
+    /* Answer & Recommendation Cards */
     .answer-card {
-        background: white;
+        background: #0f172a;
+        border: 1px solid #1e293b;
         border-radius: 14px;
         padding: 1.1rem 1.3rem;
-        border-left: 5px solid #10b981;
-        box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+        border-left: 5px solid #14b8a6;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
         margin-bottom: 1rem;
+        color: #e2e8f0;
     }
     .rec-card {
-        background: linear-gradient(90deg, #ecfdf5 0%, #f0f9ff 100%);
-        border: 1px solid #a7f3d0;
-        border-left: 5px solid #059669;
+        background: linear-gradient(90deg, rgba(20, 184, 166, 0.14) 0%, rgba(14, 165, 233, 0.12) 100%);
+        border: 1px solid rgba(45, 212, 191, 0.32);
+        border-left: 5px solid #2dd4bf;
         border-radius: 14px;
         padding: 1rem 1.3rem;
         margin: 1rem 0;
-        color: #064e3b;
+        color: #f0fdfa;
     }
     .section-title {
-        color: #1e293b;
+        color: #f8fafc !important;
         font-weight: 700;
         margin-bottom: 0.4rem;
+    }
+
+    /* Primary Button */
+    button[kind="primary"] {
+        background: linear-gradient(90deg, #1d4ed8, #0891b2) !important;
+        border: none !important;
+        color: #ffffff !important;
+        font-weight: 700 !important;
     }
 </style>
 """, unsafe_allow_html=True)
@@ -261,7 +292,7 @@ with tab3:
             list(analytics["label_counts"].items()),
             columns=["Category", "Count"],
         )
-        st.bar_chart(lbl_df.set_index("Category"), color="#7c3aed")
+        st.bar_chart(lbl_df.set_index("Category"), color="#0ea5e9")
 
     if os.path.exists("outputs/predictions.csv"):
         st.markdown("#### 📄 Preview `outputs/predictions.csv`")
